@@ -6,7 +6,7 @@
     "require-dev": {
         "phpstan/phpstan": "^2.1",
         "php-stubs/wordpress-stubs": "^6.9",
-        "php-stubs/wp-cli-stubs": "^2.12"
+        "php-stubs/wp-cli-stubs": "^3.0"
     },
     "scripts": {
         "analyse": "phpstan analyse --memory-limit=1G"
